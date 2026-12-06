@@ -1,0 +1,63 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&display=swap');
+
+*{box-sizing:border-box}
+body{
+ margin:0;background:#090817;color:#fff;
+ font-family:Cairo,sans-serif;
+}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.header{
+ padding:18px 6%;display:flex;align-items:center;
+ justify-content:space-between;border-bottom:1px solid #302449;
+ background:#100d20;
+}
+.logo{font-size:23px;font-weight:900}
+.logo span{color:#b77aff}
+.back{
+ background:#292044;border:1px solid #55417d;
+ padding:9px 17px;border-radius:12px;color:white;
+}
+.wrap{width:min(1100px,92%);margin:35px auto}
+.banner{
+ padding:35px 25px;border-radius:25px;
+ background:linear-gradient(120deg,#32145f,#174b76,#10213e);
+ border:1px solid #7650a5;
+ position:relative;overflow:hidden;
+}
+.banner h1{font-size:clamp(32px,6vw,55px);margin:10px 0}
+.banner p{font-size:17px;color:#e0d9f5}
+.banner .tag{color:#5cecff;font-weight:900}
+.products{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:18px;margin-top:28px;
+}
+.product{
+ border:1px solid #393052;border-radius:20px;
+ padding:23px;background:linear-gradient(145deg,#211a3a,#11182c);
+ transition:.25s;position:relative;overflow:hidden;
+}
+.product:hover{transform:translateY(-5px);border-color:#a46aff}
+.product .emoji{font-size:43px}
+.product h3{font-size:21px;margin:10px 0}
+.product p{color:#aaa5c2;font-size:14px}
+.price{font-size:23px;font-weight:900;color:#58e9f0}
+.buy{
+ display:block;text-align:center;margin-top:18px;
+ padding:13px;border-radius:13px;
+ background:linear-gradient(100deg,#9a4dff,#347dff);
+ color:white;font-weight:900;
+}
+.buy.disabled{background:#383449;color:#aaa;pointer-events:none}
+.note{
+ margin-top:25px;padding:18px;border-radius:15px;
+ background:#19172a;border:1px solid #40345d;
+ color:#c6c0d9;font-size:13px;line-height:1.9;
+}
+@media(max-width:650px){
+ .products{grid-template-columns:1fr}
+ .wrap{margin:22px auto}
+ .banner{padding:28px 20px}
+ .banner p{font-size:15px}
+}
